@@ -1,0 +1,63 @@
+{
+  "id": "sf2e-toolkit",
+  "title": "SF2e Toolkit",
+  "description": "The look shared by the SF2e modules of this author: colours, fonts, windows, buttons and chat cards. It does nothing alone; the other modules require it.",
+  "version": "0.0.1",
+  "library": true,
+  "url": "#{URL}#",
+  "manifest": "#{MANIFEST}#",
+  "download": "#{DOWNLOAD}#",
+  "compatibility": {
+    "minimum": "14.371",
+    "verified": "14.371"
+  },
+  "relationships": {
+    "systems": [
+      {
+        "id": "sf2e",
+        "type": "system",
+        "compatibility": {
+          "minimum": "1.7.2",
+          "verified": "1.7.2"
+        }
+      }
+    ],
+    "recommends": [
+      {
+        "id": "sf2e-builder",
+        "type": "module"
+      },
+      {
+        "id": "sf2e-combater",
+        "type": "module"
+      },
+      {
+        "id": "sf2e-hazarder",
+        "type": "module"
+      },
+      {
+        "id": "sf2e-sbattle",
+        "type": "module"
+      },
+      {
+        "id": "sf2e-store",
+        "type": "module"
+      },
+      {
+        "id": "sf2e-summons",
+        "type": "module"
+      },
+      {
+        "id": "sf2e-visioner",
+        "type": "module"
+      }
+    ]
+  },
+  "styles": [
+    "styles/base.css",
+    "styles/sf2e-design.css"
+  ],
+  "flags": {
+    "canUpload": true
+  }
+}
