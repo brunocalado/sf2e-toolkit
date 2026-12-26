@@ -4,9 +4,9 @@
   "description": "The look shared by the SF2e modules of this author: colours, fonts, windows, buttons and chat cards. It does nothing alone; the other modules require it.",
   "version": "0.0.1",
   "library": true,
-  "url": "#{URL}#",
-  "manifest": "#{MANIFEST}#",
-  "download": "#{DOWNLOAD}#",
+  "url": "https://github.com/brunocalado/sf2e-toolkit",
+  "manifest": "https://github.com/brunocalado/sf2e-toolkit/releases/latest/download/module.json",
+  "download": "https://github.com/brunocalado/sf2e-toolkit/releases/download/0.0.1/module.zip",
   "compatibility": {
     "minimum": "14.371",
     "verified": "14.371"
@@ -25,31 +25,38 @@
     "recommends": [
       {
         "id": "sf2e-builder",
-        "type": "module"
+        "type": "module",
+        "manifest": "https://github.com/brunocalado/sf2e-builder/releases/latest/download/module.json"
       },
       {
         "id": "sf2e-combater",
-        "type": "module"
+        "type": "module",
+        "manifest": "https://github.com/brunocalado/sf2e-combater/releases/latest/download/module.json"
       },
       {
         "id": "sf2e-hazarder",
-        "type": "module"
+        "type": "module",
+        "manifest": "https://github.com/brunocalado/sf2e-hazarder/releases/latest/download/module.json"
       },
       {
         "id": "sf2e-sbattle",
-        "type": "module"
+        "type": "module",
+        "manifest": "https://github.com/brunocalado/sf2e-sbattle/releases/latest/download/module.json"
       },
       {
         "id": "sf2e-store",
-        "type": "module"
+        "type": "module",
+        "manifest": "https://github.com/brunocalado/sf2e-store/releases/latest/download/module.json"
       },
       {
         "id": "sf2e-summons",
-        "type": "module"
+        "type": "module",
+        "manifest": "https://github.com/brunocalado/sf2e-summons/releases/latest/download/module.json"
       },
       {
         "id": "sf2e-visioner",
-        "type": "module"
+        "type": "module",
+        "manifest": "https://github.com/brunocalado/sf2e-visioner/releases/latest/download/module.json"
       }
     ]
   },
