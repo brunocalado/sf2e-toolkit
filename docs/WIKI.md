@@ -88,6 +88,24 @@ The markup of the ones that need more than a class is in the comments of [styles
 
 The colours, spaces and fonts are CSS variables on the same class, in [styles/base.css](../styles/base.css), with a comment on what each one is for. Violet (`--accent`) marks only what is selected or current, and `--bg-selected` is the fill that goes with it. Gold (`--pending`) marks what the user still has to do. `--danger` and `--good` are for harm and success in play.
 
+### A confirmation window
+
+```js
+const { confirm } = game.modules.get("sf2e-toolkit").api;
+const yes = await confirm({
+  module: "my-module",
+  title: "Delete store",
+  text: `"${store.name}" is deleted with its prices.`,
+  yes: "Delete store",
+  no: "Cancel"
+});
+if (yes) await store.delete();
+```
+
+It resolves to `true`, to `false`, or to `null` when the window is closed without an answer. `text` is plain text and not HTML, so a name needs no escaping. `title`, `yes` and `no` also take localization keys. `classes` adds classes to the window, and `modal: true` blocks the rest of the screen.
+
+The `api` exists from the `init` hook on. For a window with fields or other buttons, use Foundry's `DialogV2` with the classes above.
+
 ### A chat card
 
 ```js

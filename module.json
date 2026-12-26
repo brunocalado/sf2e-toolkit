@@ -1,7 +1,7 @@
 {
   "id": "sf2e-toolkit",
   "title": "SF2e Toolkit",
-  "description": "The look shared by the SF2e modules of this author: colours, fonts, windows, buttons and chat cards. It does nothing alone; the other modules require it.",
+  "description": "The look shared by the SF2e modules of this author: colours, fonts, windows, buttons and chat cards, and a confirmation window. It does nothing alone; the other modules require it.",
   "version": "0.0.1",
   "library": true,
   "url": "https://github.com/brunocalado/sf2e-toolkit",
@@ -60,6 +60,9 @@
       }
     ]
   },
+  "esmodules": [
+    "scripts/main.js"
+  ],
   "styles": [
     "styles/base.css",
     "styles/sf2e-design.css"
