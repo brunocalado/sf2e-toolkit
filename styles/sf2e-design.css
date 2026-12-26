@@ -102,33 +102,19 @@
   /* Every button has the cut corner, in every state: the shape says "button", the fill says
      which one. The border and the fill are two clipped layers, so the diagonal has a border as
      well. The cursor is left to core, which draws the table's own. */
-  .sf-btn {
+  .sf-btn,
+  .sf-choice {
     --sf-cut: 9px;
     --sf-line: var(--border-strong);
     --sf-fill: var(--bg-card);
     position: relative;
     isolation: isolate;
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    gap: 8px;
-    width: auto;
-    height: 32px;
-    min-height: 0;
     margin: 0;
-    padding: 0 16px 0 14px;
     background: none;
     border: 0;
     border-radius: 0;
     box-shadow: none;
-    outline: none;
     color: var(--text-1);
-    font-family: var(--font-text);
-    font-size: 14px;
-    font-weight: 500;
-    line-height: 1;
-    white-space: nowrap;
-    transition: transform var(--motion-fast) var(--ease-out);
 
     &::before,
     &::after {
@@ -147,6 +133,23 @@
       background: var(--sf-fill);
       clip-path: polygon(0 0, calc(100% - var(--sf-cut) + 0.6px) 0, 100% calc(var(--sf-cut) - 0.6px), 100% 100%, 0 100%);
     }
+  }
+  .sf-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    width: auto;
+    height: 32px;
+    min-height: 0;
+    padding: 0 16px 0 14px;
+    outline: none;
+    font-family: var(--font-text);
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 1;
+    white-space: nowrap;
+    transition: transform var(--motion-fast) var(--ease-out);
 
     i { color: var(--text-2); font-size: 12px; }
 
@@ -187,6 +190,31 @@
   }
   .sf-btn.is-icon { --sf-cut: 8px; width: 32px; padding: 0; }
   .sf-btn.is-small { --sf-cut: 7px; height: 28px; padding: 0 12px 0 10px; font-size: 13px; }
+
+  /* A button that is the current choice, such as a filter that is on. The hovers are restated
+     because a quiet button drops its line and fill to neutral there. */
+  .sf-btn.is-selected:not(:disabled) {
+    &,
+    &:hover,
+    &.is-quiet:hover { --sf-line: var(--accent); --sf-fill: var(--bg-selected); }
+  }
+
+  /* ---------------------------------------- */
+  /*  Choice card                             */
+  /* ---------------------------------------- */
+
+  /* A card that is clicked to choose it, in the button's frame. The module lays out what is inside.
+     <label class="sf-choice"><input type="radio" name="…">…</label>, or a <button> with
+     "is-selected". The input is hidden but keeps the keyboard; a toggle (sf-check) stays visible. */
+  .sf-choice {
+    cursor: pointer;
+
+    &:hover { --sf-line: var(--text-4); }
+    &:is(.is-selected, :has(input:checked)) { --sf-line: var(--accent); --sf-fill: var(--bg-selected); }
+    &:is(:focus-visible, :has(> input:not(.sf-check):focus-visible)) { outline: 2px solid var(--focus); outline-offset: 1px; }
+
+    > input:not(.sf-check) { position: absolute; width: 1px; height: 1px; margin: 0; opacity: 0; pointer-events: none; }
+  }
 
   /* ---------------------------------------- */
   /*  Fields                                  */
@@ -686,7 +714,7 @@
     color: var(--text-1);
 
     &:hover { background: var(--bg-callout); }
-    &.is-selected { background: linear-gradient(var(--accent-soft), var(--accent-soft)), var(--bg-card); box-shadow: inset 3px 0 0 var(--accent); }
+    &.is-selected { background: var(--bg-selected); box-shadow: inset 3px 0 0 var(--accent); }
   }
 
   /* ---------------------------------------- */

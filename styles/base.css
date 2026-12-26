@@ -60,6 +60,7 @@
   --accent: #B79CFF;                       /* violet: selection and current state */
   --on-accent: #0B0D12;                    /* text on violet, 8.5:1 */
   --accent-soft: rgba(183, 156, 255, 0.07); /* tint behind the selected card */
+  --bg-selected: linear-gradient(var(--accent-soft), var(--accent-soft)), var(--bg-card); /* the whole fill of what is selected, for a background or --sf-fill; the border beside it is --accent */
   --pending: #F0B44C;                      /* gold: only what blocks progress; a blue sits too close to the violet */
   --dot-grid: rgba(255, 255, 255, 0.035);  /* the center column's grid */
   --accent-hi: #CDB9FF;                    /* top of the primary button's gradient; --on-accent on it 11.1:1 */

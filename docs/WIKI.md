@@ -67,7 +67,8 @@ static DEFAULT_OPTIONS = {
 
 | Class | What it is |
 | --- | --- |
-| `sf-btn` | A button. Also `is-primary`, `is-quiet`, `is-icon` and `is-small` |
+| `sf-btn` | A button. Also `is-primary`, `is-quiet`, `is-icon`, `is-small`, and `is-selected` for the current choice |
+| `sf-choice` | A card that is clicked to choose it, on a label with a radio or checkbox, or on a button with `is-selected` |
 | `sf-foot` | The strip of buttons that ends a window |
 | `sf-field`, `sf-label`, `sf-hint` | A field with a label and a hint |
 | `sf-input`, `sf-select`, `sf-search` | Text and number inputs, a select, a search box |
@@ -85,7 +86,7 @@ The markup of the ones that need more than a class is in the comments of [styles
 
 ### Colours
 
-The colours, spaces and fonts are CSS variables on the same class, in [styles/base.css](../styles/base.css), with a comment on what each one is for. Violet (`--accent`) marks only what is selected or current. Gold (`--pending`) marks what the user still has to do. `--danger` and `--good` are for harm and success in play.
+The colours, spaces and fonts are CSS variables on the same class, in [styles/base.css](../styles/base.css), with a comment on what each one is for. Violet (`--accent`) marks only what is selected or current, and `--bg-selected` is the fill that goes with it. Gold (`--pending`) marks what the user still has to do. `--danger` and `--good` are for harm and success in play.
 
 ### A chat card
 
