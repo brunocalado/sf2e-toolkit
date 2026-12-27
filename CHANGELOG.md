@@ -1,4 +1,4 @@
-# Unreleased
+# 0.0.1
 
 - [Added] The shared SF2e look as a module: tokens, fonts, components and the chat card.
 - [Added] Enabling the toolkit offers the other SF2e modules.
