@@ -1,6 +1,6 @@
 # Unreleased
 
-- [Added] Enabling the toolkit also offers SF2e Stellar Rolls.
+- [Added] Enabling the toolkit also offers SF2e Quick Rules and SF2e Stellar Rolls.
 
 # 0.0.1
 

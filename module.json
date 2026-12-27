@@ -39,6 +39,11 @@
         "manifest": "https://github.com/brunocalado/sf2e-hazarder/releases/latest/download/module.json"
       },
       {
+        "id": "sf2e-quickrules",
+        "type": "module",
+        "manifest": "https://github.com/brunocalado/sf2e-quickrules/releases/latest/download/module.json"
+      },
+      {
         "id": "sf2e-sbattle",
         "type": "module",
         "manifest": "https://github.com/brunocalado/sf2e-sbattle/releases/latest/download/module.json"
