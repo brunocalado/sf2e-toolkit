@@ -2,11 +2,11 @@
   "id": "sf2e-toolkit",
   "title": "SF2e Toolkit",
   "description": "The look shared by the SF2e modules of this author: colours, fonts, windows, buttons and chat cards, and a confirmation window. It does nothing alone; the other modules require it.",
-  "version": "0.0.1",
+  "version": "0.0.2",
   "library": true,
   "url": "https://github.com/brunocalado/sf2e-toolkit",
   "manifest": "https://github.com/brunocalado/sf2e-toolkit/releases/latest/download/module.json",
-  "download": "https://github.com/brunocalado/sf2e-toolkit/releases/download/0.0.1/module.zip",
+  "download": "https://github.com/brunocalado/sf2e-toolkit/releases/download/0.0.2/module.zip",
   "compatibility": {
     "minimum": "14.371",
     "verified": "14.371"
