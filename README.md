@@ -19,6 +19,7 @@ Only if you use one of the modules below. It does nothing alone, and a module th
 | [SF2e Hazarder](https://github.com/brunocalado/sf2e-hazarder) | Runs hazards |
 | [SF2e Quick Rules](https://github.com/brunocalado/sf2e-quickrules) | Searches the rules |
 | [SF2e Starship Battle](https://github.com/brunocalado/sf2e-sbattle) | Runs tactical starship battles |
+| [SF2e Stellar Rolls](https://github.com/brunocalado/sf2e-stellar-rolls) | Asks the players for a check and shows it on a 3D table |
 | [SF2e Store](https://github.com/brunocalado/sf2e-store) | Runs shops |
 | [SF2e Summons](https://github.com/brunocalado/sf2e-summons) | Puts summoned creatures on the map |
 | [SF2e Visioner](https://github.com/brunocalado/sf2e-visioner) | Tracks visibility and cover between tokens |
