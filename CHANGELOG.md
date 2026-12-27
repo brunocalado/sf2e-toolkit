@@ -1,3 +1,7 @@
+# Unreleased
+
+- [Added] Enabling the toolkit also offers SF2e Stellar Rolls.
+
 # 0.0.1
 
 - [Added] The shared SF2e look as a module: tokens, fonts, components and the chat card.

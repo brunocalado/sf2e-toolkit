@@ -44,6 +44,11 @@
         "manifest": "https://github.com/brunocalado/sf2e-sbattle/releases/latest/download/module.json"
       },
       {
+        "id": "sf2e-stellar-rolls",
+        "type": "module",
+        "manifest": "https://github.com/brunocalado/sf2e-stellar-rolls/releases/latest/download/module.json"
+      },
+      {
         "id": "sf2e-store",
         "type": "module",
         "manifest": "https://github.com/brunocalado/sf2e-store/releases/latest/download/module.json"
